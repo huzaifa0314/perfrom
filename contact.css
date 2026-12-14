@@ -1,0 +1,87 @@
+body{background-color: #111111;
+    border-left: #cfb53b solid 1px;
+    border-right:#cfb53b solid 1px ;
+    border-bottom:#cfb53b solid 1px ;
+
+
+.frist-div{ width: 100%;
+height: 110px;
+background-color: #111111;
+display: flex;
+flex-direction: row;
+border: solid #d4af37;}
+
+
+.h-p{color:#d4af37;
+display: flex;
+justify-content: center;
+flex-direction: column;
+width: 400px;
+height:100%;
+margin-left: 30px; 
+}
+
+.h-p h1{ display: flex;
+margin-top: 0%;
+margin-bottom: 0%;} 
+
+.white{ color: aliceblue;}
+
+.h-p p{ display: flex;
+margin-top: 0%;
+margin-bottom: 0%;}
+
+.king{ width: 100px;
+height: 20px;}
+
+.link-div{ width: 75%;
+height: 100%;
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 50px;}
+
+.img{ width: 100%;
+height: 320px;
+border: #cfb53b solid 1px;}
+.nub{
+    color: aqua;
+    margin-right: 8px;
+}
+.main-email{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+/* border-color: #cfb53b solid 1px; */
+}
+
+    .main-email div{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .main-email div h3{
+        color: #d4af37;
+        
+    }
+    .main-email div p{
+        color: aliceblue;
+        margin-top: 0px;
+    }
+
+    .social-media div{
+        color: #d4af37;
+        text-align: center;
+
+    }
+    .social-media a{
+margin: 0 10px;
+    }
+
+    .social-media{
+        border: #cfb53b solid 1px;
+    }
+    .main-feedback{
+        width: 150px;
+    }
